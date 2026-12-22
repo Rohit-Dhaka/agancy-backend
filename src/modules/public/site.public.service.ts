@@ -13,7 +13,7 @@ export async function getPublicLogo() {
     occasion: active.occasion ? { name: active.occasion.name } : null,
     light: toPublicImage(active.light),
     dark: toPublicImage(active.dark),
-    favicon: toPublicImage(active.favicon),
+    favicon: toPublicImage(active.iconLight),
   };
 }
 

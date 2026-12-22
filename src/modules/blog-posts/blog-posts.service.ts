@@ -218,7 +218,7 @@ export async function listPosts(query: ListPostsQuery): Promise<{ items: PostLis
   if (query.status) filter.status = query.status;
   if (query.category) filter.category = query.category;
   if (query.tag) filter.tags = query.tag;  
-  if (query.author) filter.authors = query.author;
+  if (query.author) Object.assign(filter, { authors: query.author });
   if (query.search) {
     const pattern = new RegExp(escapeRegex(query.search), "i");
     filter.$or = [{ title: pattern }, { slug: pattern }];

@@ -16,7 +16,7 @@ export function startLogoScheduleJob(): () => void {
 
     try {
       const active = await getActiveLogos();
-      const key = JSON.stringify([active.light?.publicId, active.dark?.publicId, active.favicon?.publicId]);
+      const key = JSON.stringify([active.light?.publicId, active.dark?.publicId, active.iconLight?.publicId, active.iconDark?.publicId]);
 
       // The first check only remembers the state, so a restart does not refresh the sites
       if (lastKey !== null && key !== lastKey) {

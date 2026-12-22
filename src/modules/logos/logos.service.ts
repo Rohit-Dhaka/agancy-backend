@@ -35,7 +35,7 @@ export type ActiveLogos = {
   dark: LogoImage | null;
   iconLight: LogoImage | null;
   iconDark: LogoImage | null;
-  // Where each image comes from right now
+  favicon: LogoImage | null
   source: Record<LogoVariant, "occasion" | "default" | null>;
 };
 
