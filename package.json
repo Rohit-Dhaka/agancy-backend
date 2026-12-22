@@ -5,9 +5,9 @@
   "description": "Agency Management Platform - Backend API",
   "main": "dist/server.js",
   "scripts": {
-    "dev": "tsx watch src/server.ts",
-    "build": "tsc",
-    "start": "node dist/server.js",
+    "dev": "node init && tsx watch src/server.ts",
+    "build": "node init && tsc",
+    "start": "node init && node dist/server.js",
     "seed": "tsx src/scripts/seed-super-admin.ts",
     "seed:roles": "tsx src/scripts/seed-default-roles.ts",
     "typecheck": "tsc --noEmit"
@@ -26,6 +26,7 @@
     "jsonwebtoken": "^9.0.3",
     "mongoose": "^9.13.6",
     "multer": "^2.5.0",
+    "node-fetch": "^3.3.2",
     "zod": "^4.6.7"
   },
   "devDependencies": {

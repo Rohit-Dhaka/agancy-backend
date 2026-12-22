@@ -5,8 +5,6 @@ node_modules/
 dist/
 
 # environment (secrets kabhi commit nahi hote)
-.env
-.env.*
 !.env.example
 
 # logs
@@ -16,10 +14,10 @@ npm-debug.log*
 # OS and editor
 .DS_Store
 Thumbs.db
-.vscode/*
 !.vscode/extensions.json
 .idea/
 
 # tests and temp
 coverage/
 tmp/
+config.bat
